@@ -1,0 +1,85 @@
+/* Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.neon-text {
+  color: #00f7ff;
+  text-shadow: 0 0 5px #00f7ff, 0 0 15px #00f7ff;
+}
+
+.text-neon {
+  color: #00f7ff;
+}
+
+.btn-neon {
+  background: #00f7ff;
+  color: #000;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+
+.btn-neon:hover {
+  background: #ff00ff;
+  color: #fff;
+  box-shadow: 0 0 15px #ff00ff;
+}
+
+/* Hero */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+}
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #00f7ff;
+  object-fit: cover;
+  box-shadow: 0 0 15px #00f7ff;
+}
+
+/* Skills */
+.skill-card {
+  background: #1a1a2e;
+  border: none;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #00f7ff;
+}
+.progress {
+  background: #333;
+  height: 8px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+.progress-bar {
+  background: #00f7ff;
+}
+
+/* Projects */
+.project-card {
+  background: #1a1a2e;
+  border: none;
+  transition: 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #ff00ff;
+}
+
+/* Contact */
+#contact a {
+  text-decoration: none;
+}
